@@ -8,20 +8,20 @@ A desktop companion built for ESP32 microcontrollers. When your desk is quiet, i
 
 ---
 
-## ✨ Features
+## Features
 
-* **🕰️ Clock Dashboard:** A clean, modern idle screen featuring a massive digital time display, localized weather icons, current temperature, and a sleek centered date readout.
-* **🎵 Real-Time Spotify Visualizer:** 
+* **Clock dashboard:** A clean, modern idle screen featuring a massive digital time display, localized weather icons, current temperature, and a sleek centered date readout.
+* **Spotify visualizer:** 
   * High-performance album art rendering via JPEG decoding (`TJpgDec`).
   * Smooth marquee scrolling for long song titles.
   * Live track progress bar and elapsed/remaining timers.
   * Pause state badges and touch-controlled immersive **Fullscreen Art Mode**.
-* **⚡ Flicker-Free Optimization:** The clock screen intelligently updates only when the minute changes, keeping the display static and crisp when idle.
-* **🌐 Flexible Connectivity:** Built-in `WiFiManager` portal fallback for easy network configuration alongside multi-AP support.
+* **Flicker-free optimization:** The clock screen intelligently updates only when the minute changes, keeping the display static and crisp when idle.
+* **Flexible connectivity:** Built-in `WiFiManager` portal fallback for easy network configuration alongside multi-AP support.
 
 ---
 
-## 🛠️ Hardware Flexibility
+## Hardware flexibility
 
 While originally optimized for my CYD (ESP32-2432S028) (320x240 TFT LCD with XPT2046 touch), `spotifyesp32` can be ported to other hardware layouts:
 * **ESP32 CYD** (320x240 TFT LCD + Touch)
@@ -30,7 +30,7 @@ While originally optimized for my CYD (ESP32-2432S028) (320x240 TFT LCD with XPT
 
 ---
 
-## 💻 Development Frameworks
+## Development frameworks
 
 You aren't strictly limited to the Arduino IDE, but it's what I used for this project. This project can be built using:
 * **Arduino IDE** (Standard setup with Library Manager)
@@ -38,7 +38,7 @@ You aren't strictly limited to the Arduino IDE, but it's what I used for this pr
 
 ---
 
-## 📦 Required Libraries
+## Required libraries
 
 Make sure you have the following installed: (if using the Arduino IDE, via the **Library Manager**):
 
@@ -52,7 +52,7 @@ Make sure you have the following installed: (if using the Arduino IDE, via the *
 
 ---
 
-## ⚙️ Configuring `TFT_eSPI` (`User_Setup.h`)
+## Configuring `TFT_eSPI` (`User_Setup.h`)
 
 Before uploading, you must configure the `TFT_eSPI` library to match your display hardware.
 
@@ -73,9 +73,9 @@ Before uploading, you must configure the `TFT_eSPI` library to match your displa
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
-1. **Clone the Repository:**
+1. **Clone the repository:**
    ```bash
    git clone [https://github.com/itssmnle/spotifyesp32.git](https://github.com/itssmnle/spotifyesp32.git)
 
