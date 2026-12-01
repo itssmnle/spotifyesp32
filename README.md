@@ -1,5 +1,6 @@
 <img width="2172" height="724" alt="spotifyesp32-readme-banner" src="https://github.com/user-attachments/assets/8730b067-58cb-4cfc-98df-ae78197800d1" />
 
+---
 
 A desktop companion built for ESP32 microcontrollers. When your desk is quiet, it functions as a minimalist, clock and weather dashboard. The second you hit play on Spotify, it instantly transforms into an interactive live music visualiser with album art, marquee titles, and song progress tracking.
 
